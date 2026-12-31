@@ -53,6 +53,12 @@ For experienced players who can vary their tapping speed. In this run of six cir
 
 Unaffiliated with osu! or the artist.
 
+## License
+
+The maps and images in this repository are licensed under [CC BY 4.0](LICENSE). You may use, share and change them, including commercially, if you credit **4zena**, link to the license and say what you changed.
+
+**The song is not covered.** The music, its title and its recording belong to their owners. This license gives no right to use them.
+
 ---
 
 ## Languages
